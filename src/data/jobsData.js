@@ -6,7 +6,7 @@ const jobsData = [
     industry: "IT",
     salary: "6 LPA",
     experience: "2 Years",
-    joiningDate: "2026-06-01",
+    joiningDate: "01-06-2026",
   },
 
   {
@@ -15,7 +15,7 @@ const jobsData = [
     industry: "Software",
     salary: "8 LPA",
     experience: "3 Years",
-    joiningDate: "2026-06-15",
+    joiningDate: "15-06-2026",
   },
 
   {
@@ -24,7 +24,7 @@ const jobsData = [
     industry: "Design",
     salary: "5 LPA",
     experience: "1 Year",
-    joiningDate: "2026-07-10",
+    joiningDate: "10-07-2026",
   },
 
   {
@@ -33,7 +33,7 @@ const jobsData = [
     industry: "Analytics",
     salary: "7 LPA",
     experience: "2 Years",
-    joiningDate: "2026-07-20",
+    joiningDate: "20-07-2026",
   },
 
   {
@@ -42,7 +42,7 @@ const jobsData = [
     industry: "Software",
     salary: "9 LPA",
     experience: "4 Years",
-    joiningDate: "2026-08-05",
+    joiningDate: "05-08-2026",
   },
 
   {
@@ -51,7 +51,7 @@ const jobsData = [
     industry: "Marketing",
     salary: "4 LPA",
     experience: "1 Year",
-    joiningDate: "2026-08-15",
+    joiningDate: "15-08-2026",
   },
 
   {
@@ -60,7 +60,7 @@ const jobsData = [
   industry: "Software",
   salary: "7 LPA",
   experience: "2 Years",
-  joiningDate: "2026-09-01",
+  joiningDate: "01-09-2026",
 },
 
 {
@@ -69,7 +69,7 @@ const jobsData = [
   industry: "Human Resources",
   salary: "5 LPA",
   experience: "3 Years",
-  joiningDate: "2026-09-15",
+  joiningDate: "15-09-2026",
 },
 
 ];
